@@ -15,4 +15,5 @@
 
 
 # Grades Page
-<img width="929" alt="Screen Shot 2024-12-03 at 8 16 00 PM" src="https://github.com/user-attachments/assets/ed529e4e-3973-4827-9f8d-246bc29461ef">
+<img width="928" alt="Screen Shot 2024-12-03 at 8 22 49 PM" src="https://github.com/user-attachments/assets/afbc2c15-00c7-491f-a342-0f487e0fc132">
+
